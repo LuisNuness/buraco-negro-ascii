@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>art.py — Black Hole 9:16</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="screen-bg">
+    <div class="frame-9x16">
+      <section class="stage-wrap">
+        <canvas id="scene"></canvas>
+
+        <div class="hud-top-right">
+          <span class="dot">●</span>
+          <span id="hud-time">t 00.00s</span>
+        </div>
+
+        <div class="hud-bottom-left">
+          <div id="hud-metrics">spin 0.00 &nbsp; heat 0.00</div>
+          <div id="hud-letters">letters 0</div>
+        </div>
+
+        <!-- Assinatura escrita progressivamente ao final -->
+        <div class="signature-overlay" id="signature-overlay">
+          <div class="sig-write-wrap" id="sig-write-wrap">
+            <div class="sig-name">Luís Nunes</div>
+            <svg class="sig-line" viewBox="0 0 220 16" preserveAspectRatio="none">
+              <path
+                id="sig-path"
+                d="M12,11 Q110,2 208,11"
+                fill="none"
+                stroke="rgba(255,220,185,0.72)"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="code-card">
+        <div class="code-header">
+          <div class="mac-dots">
+            <span class="dot-r"></span>
+            <span class="dot-y"></span>
+            <span class="dot-g"></span>
+          </div>
+          <div class="code-title">black-hole.py</div>
+          <div class="controls">
+            <button id="pause-btn" title="Pausar/Retomar">❚❚</button>
+            <button id="pace-btn" title="Velocidade">1x</button>
+            <button id="replay-btn" title="Reiniciar">↻</button>
+            <button id="export-btn" title="Exportar MP4 1080x1920 (tecla E)">MP4</button>
+          </div>
+        </div>
+        <div class="code-body" id="code-body"></div>
+        <div class="code-footer">
+          <span id="breadcrumb-fn">accretion_disk</span>
+          <span id="hud-fps">running - 60 fps</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
